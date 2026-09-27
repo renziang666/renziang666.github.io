@@ -3,274 +3,194 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Ziang Ren | Academic Homepage</title>
+    <title>Ziang Ren</title>
     <meta
       name="description"
-      content="Academic homepage of Ziang Ren, an undergraduate researcher working on Vision-Language-Action models, humanoid interaction, and multilingual speech modeling."
+      content="Ziang Ren is an undergraduate researcher working on Vision-Language-Action models, dexterous manipulation, and embodied AI."
     >
     <meta name="author" content="Ziang Ren">
-    <meta property="og:title" content="Ziang Ren | Academic Homepage">
+    <meta property="og:title" content="Ziang Ren">
     <meta
       property="og:description"
-      content="Research in VLA models, humanoid interaction, egocentric pretraining, active gaze, and multilingual ASR."
+      content="Research in Vision-Language-Action models, dexterous manipulation, active vision, and multimodal robot learning."
     >
     <meta property="og:type" content="website">
     <meta property="og:image" content="assets/portrait.jpg">
     <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-    <link rel="preload" href="assets/portrait.jpg" as="image">
     <link rel="stylesheet" href="styles.css">
   </head>
   <body>
-    <header class="site-header" data-header>
-      <a class="brand" href="#top" aria-label="Ziang Ren homepage">
-        <span class="brand-mark">ZR</span>
-        <span>Ziang Ren</span>
-      </a>
-      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" data-nav-toggle>
-        <span class="sr-only">Toggle navigation</span>
-        <span></span>
-        <span></span>
-        <span></span>
-      </button>
-      <nav class="site-nav" id="site-nav" data-nav>
-        <a href="#research">Research</a>
-        <a href="#experience">Experience</a>
-        <a href="#publications">Publications</a>
-        <a href="#projects">Projects</a>
-        <a href="#awards">Awards</a>
+    <div class="page">
+      <nav class="top-nav" aria-label="Primary navigation">
+        <a class="site-name" href="#top">Ziang Ren</a>
+        <div class="nav-links">
+          <a href="#about">About</a>
+          <a href="#news">News</a>
+          <a href="#publications">Publications</a>
+          <a href="#experience">Experience</a>
+        </div>
       </nav>
-    </header>
 
-    <main id="top">
-      <section class="hero" aria-labelledby="hero-title">
-        <div class="hero-copy">
-          <p class="eyebrow">Undergraduate Researcher in Embodied AI</p>
-          <h1 id="hero-title">Ziang Ren</h1>
-          <p class="hero-subtitle">
-            I work on Vision-Language-Action models for humanoid robots, with a focus on human-to-robot
-            data transfer, egocentric pretraining, active gaze, multimodal interaction, and speech modeling.
-          </p>
-          <div class="hero-actions" aria-label="Profile links">
-            <a class="button primary" href="https://scholar.google.com/citations?user=ZpQF0_QAAAAJ&hl=zh-CN" target="_blank" rel="noreferrer">
-              Google Scholar
-            </a>
-            <a class="button secondary" href="#publications">View Publications</a>
+      <main id="top">
+        <header class="profile">
+          <img class="portrait" src="assets/portrait.jpg" alt="Portrait of Ziang Ren">
+          <div class="profile-copy">
+            <h1>Ziang Ren <span lang="zh-CN">任子昂</span></h1>
+            <p class="role">Undergraduate Researcher in Embodied AI</p>
+            <p>
+              B.Eng. Candidate in Electronic Information Engineering<br>
+              Beijing Institute of Technology, expected 2027
+            </p>
+            <p>
+              Research Intern at Galbot<br>
+              Vision-Language-Action Models · Dexterous Manipulation
+            </p>
+            <p class="profile-links">
+              <a href="assets/Ziang_Ren_CV.pdf">CV</a>
+              <span aria-hidden="true">/</span>
+              <a href="https://github.com/renziang666" target="_blank" rel="noreferrer">GitHub</a>
+            </p>
           </div>
-        </div>
-        <aside class="profile" aria-label="Profile summary">
-          <img src="assets/portrait.jpg" alt="Portrait of Ziang Ren" class="profile-photo">
-          <div class="profile-details">
-            <p class="profile-name">Ziang Ren</p>
-            <p>B.Eng. Candidate, Electronic Information Engineering</p>
-            <p>Beijing Institute of Technology</p>
-            <p>Expected Graduation: 2027</p>
+        </header>
+
+        <section id="about">
+          <h2>About Me</h2>
+          <p>
+            Hi, I am Ziang Ren. I am currently a research intern at Galbot, where I work on
+            Vision-Language-Action (VLA) models, dexterous-hand manipulation, and in-context robot learning.
+            I have participated in training embodied foundation models and have hands-on experience across
+            large-scale data processing, distributed training, model iteration, and real-robot deployment.
+          </p>
+          <p>
+            My broader interests include human-to-robot data transfer, egocentric pretraining, active vision,
+            and multimodal humanoid interaction. I enjoy building complete learning systems from data collection
+            and model training to inference on physical robots. I am seeking Ph.D. opportunities in embodied AI,
+            robot learning, and multimodal foundation models.
+          </p>
+        </section>
+
+        <section id="interests">
+          <h2>Research Interests</h2>
+          <ul class="plain-list">
+            <li>
+              <strong>Robot learning:</strong> VLA models, embodied foundation models, dexterous manipulation,
+              in-context adaptation, human-to-robot transfer, and active vision.
+            </li>
+            <li>
+              <strong>Multimodal learning:</strong> humanoid interaction, co-speech gesture generation,
+              multilingual speech modeling, and efficient inference.
+            </li>
+          </ul>
+        </section>
+
+        <section id="news">
+          <h2>News</h2>
+          <ul class="news-list">
+            <li><span>[2026-09]</span> Released <a href="https://arxiv.org/abs/2609.25750" target="_blank" rel="noreferrer">Fisheye-VLA</a>, a single-fisheye visual interface for VLA manipulation.</li>
+            <li><span>[2026]</span> <a href="https://robogesture.github.io/" target="_blank" rel="noreferrer">RoboGesture</a> was accepted to ECCV 2026.</li>
+            <li><span>[2026]</span> Unified Gradient Projection was selected for an oral presentation at Interspeech 2026.</li>
+          </ul>
+        </section>
+
+        <section id="publications">
+          <h2>Publications &amp; Preprints</h2>
+          <ol class="publication-list">
+            <li>
+              <p class="paper-title">
+                <a href="https://arxiv.org/abs/2609.25750" target="_blank" rel="noreferrer">Fisheye-VLA: Decoupling Coverage and Acuity for Manipulation with a Single Fisheye Camera</a>
+              </p>
+              <p><strong>Ziang Ren</strong>, Zike Yan, Raymond Zhang, Xuguo He, Zhongyu Li</p>
+              <p class="venue">arXiv preprint, 2026. Submitted to ICRA 2027.</p>
+              <p>
+                A single-fisheye visual interface that combines broad scene coverage with end-effector-centered
+                local detail for tabletop, shelf, and conveyor manipulation.
+              </p>
+              <p class="paper-links"><a href="https://arxiv.org/abs/2609.25750" target="_blank" rel="noreferrer">Paper</a></p>
+            </li>
+
+            <li>
+              <p class="paper-title">
+                <a href="https://robogesture.github.io/" target="_blank" rel="noreferrer">RoboGesture: Real-Time Semantic-aligned Co-Speech Gestures Generation for Humanoid Interaction</a>
+              </p>
+              <p>Zifan Wang*, <strong>Ziang Ren*</strong>, Pengyang Shi*, Zirui Wang, Chenghuai Lin, Tianze Wang, Zekun Qi, Liangliang Zhao, He Wang, Li Yi</p>
+              <p class="venue">European Conference on Computer Vision (ECCV), 2026.</p>
+              <p>
+                A streaming co-speech gesture system for expressive humanoid interaction. I worked primarily on
+                model development, iteration, and deployment on the Unitree G1.
+              </p>
+              <p class="paper-links"><a href="https://robogesture.github.io/" target="_blank" rel="noreferrer">Project</a></p>
+            </li>
+
+            <li>
+              <p class="paper-title">
+                <a href="https://arxiv.org/abs/2607.11163" target="_blank" rel="noreferrer">Unified Gradient Projection: Language-Balanced Continual Learning for Multilingual Low-Resource ASR</a>
+              </p>
+              <p><strong>Ziang Ren*</strong>, Guodong Lin*, Yuchen Ai, Kaize Tan, Wei-Qiang Zhang</p>
+              <p class="venue">Interspeech 2026, Oral Presentation.</p>
+              <p>
+                A language-balanced gradient projection method that improves continual adaptation while reducing
+                catastrophic forgetting in multilingual low-resource speech recognition.
+              </p>
+              <p class="paper-links"><a href="https://arxiv.org/abs/2607.11163" target="_blank" rel="noreferrer">Paper</a></p>
+            </li>
+          </ol>
+          <p class="note">* Equal contribution.</p>
+        </section>
+
+        <section id="experience">
+          <h2>Research Experience</h2>
+          <div class="experience-list">
+            <article>
+              <div class="entry-heading">
+                <h3>Research Intern, Tsinghua University / Galbot</h3>
+                <span>2025 - 2026</span>
+              </div>
+              <p class="advisor">Advisor: Prof. Yi Li</p>
+              <ul>
+                <li>Developed and deployed RoboGesture on the Unitree G1, focusing on model iteration and streaming inference.</li>
+                <li>Built preprocessing pipelines for more than 10,000 hours of egocentric data and debugged large distributed training jobs.</li>
+                <li>Developing in-context learning VLA systems across data collection, training, inference, and real-robot deployment.</li>
+              </ul>
+            </article>
+
+            <article>
+              <div class="entry-heading">
+                <h3>Summer Research Intern, The Chinese University of Hong Kong</h3>
+                <span>Jun. - Aug. 2026</span>
+              </div>
+              <p class="advisor">Advisor: Prof. Zhongyu Li</p>
+              <ul>
+                <li>Led Fisheye-VLA from data collection and visual-interface design to training and robot deployment.</li>
+                <li>Studied active visual allocation and geometry-aware encoding for tabletop, shelf, and conveyor manipulation.</li>
+              </ul>
+            </article>
+
+            <article>
+              <div class="entry-heading">
+                <h3>Research Intern, Tsinghua University, Speech and Audio Laboratory</h3>
+                <span>2024 - 2025</span>
+              </div>
+              <ul>
+                <li>Proposed Unified Gradient Projection for low-resource multilingual ASR and continual learning.</li>
+                <li>Worked on large-scale fine-tuning, streaming inference, and multilingual evaluation.</li>
+              </ul>
+            </article>
           </div>
-        </aside>
-      </section>
+        </section>
 
-      <section class="section compact" id="about" aria-labelledby="about-title">
-        <div class="section-heading">
-          <p class="eyebrow">Profile</p>
-          <h2 id="about-title">About</h2>
-        </div>
-        <div class="content-block">
-          <p>
-            I am an undergraduate student at Beijing Institute of Technology, pursuing a B.Eng. in Electronic
-            Information Engineering. My research centers on embodied intelligence, especially how generalist
-            robot models can learn from human egocentric data, teleoperation, and multimodal interaction.
-          </p>
-          <p>
-            I have participated in training foundation models for humanoid and robotic systems, gaining hands-on
-            experience across data pipelines, model design, large-scale training, post-training, streaming
-            inference, and physical robot deployment. This has shaped my interest in building models that are not
-            only powerful in representation learning, but also reliable when connected to real-world embodied
-            systems.
-          </p>
-          <p>
-            I am particularly interested in Vision-Language-Action models and World Action Models, including
-            spatial representation learning, cross-embodiment generalization, active gaze, and long-horizon
-            robot behavior. I am currently seeking Ph.D. opportunities in embodied AI, robotics foundation
-            models, and multimodal robot learning.
-          </p>
-          <dl class="facts" aria-label="Education details">
-            <div>
-              <dt>Education</dt>
-              <dd>Beijing Institute of Technology, B.Eng. in Electronic Information Engineering</dd>
-            </div>
-          </dl>
-        </div>
-      </section>
+        <section id="awards">
+          <h2>Honors &amp; Awards</h2>
+          <ul class="plain-list">
+            <li>National Award, China Undergraduate Mathematical Modeling Contest</li>
+            <li>National Award, Integrated Circuit Innovation and Entrepreneurship Competition</li>
+          </ul>
+        </section>
+      </main>
 
-      <section class="section" id="research" aria-labelledby="research-title">
-        <div class="section-heading">
-          <p class="eyebrow">Research</p>
-          <h2 id="research-title">Research Interests</h2>
-        </div>
-        <div class="research-grid">
-          <article class="research-item">
-            <span class="item-index">01</span>
-            <h3>Vision-Language-Action Models</h3>
-            <p>
-              Large-scale VLA pretraining and post-training for humanoid robots, with emphasis on long-horizon
-              behavior, whole-body loco-manipulation, and reliable embodied execution.
-            </p>
-          </article>
-          <article class="research-item">
-            <span class="item-index">02</span>
-            <h3>Human-Egocentric Data Transfer</h3>
-            <p>
-              Egocentric and teleoperation data pipelines that bridge human demonstrations and robot policy
-              learning, improving spatial understanding and cross-embodiment generalization.
-            </p>
-          </article>
-          <article class="research-item">
-            <span class="item-index">03</span>
-            <h3>Active Gaze and Multimodal HRI</h3>
-            <p>
-              Active gaze strategies, semantic-acoustic alignment, and real-time motion generation for expressive,
-              low-latency humanoid interaction.
-            </p>
-          </article>
-          <article class="research-item">
-            <span class="item-index">04</span>
-            <h3>Speech and Audio Modeling</h3>
-            <p>
-              Multilingual ASR, continual learning, streaming inference, and language-balanced optimization for
-              low-resource speech recognition.
-            </p>
-          </article>
-        </div>
-      </section>
-
-      <section class="section" id="experience" aria-labelledby="experience-title">
-        <div class="section-heading">
-          <p class="eyebrow">Experience</p>
-          <h2 id="experience-title">Research Experience</h2>
-        </div>
-        <div class="timeline">
-          <article class="timeline-item">
-            <div class="timeline-meta">
-              <span>2025 - 2026</span>
-              <strong>Tsinghua University / Galbot</strong>
-            </div>
-            <div class="timeline-content">
-              <h3>Research Intern, advised by Prof. Yi Li</h3>
-              <p class="tags">Humanoid VLA · Multimodal HRI · Dual-arm wheeled robots</p>
-              <ul>
-                <li>Contributed to VLA training for humanoid whole-body loco-manipulation.</li>
-                <li>Designed an egocentric pretraining pipeline that leverages human teleoperation and first-person visual data.</li>
-                <li>Built a streaming audio-to-motion generation system with semantic-acoustic alignment and diffusion or flow-based motion generation for low-latency humanoid interaction.</li>
-                <li>Deployed research systems on physical Unitree G1 humanoid and Galbot platforms.</li>
-                <li>Initiated exploratory work on human-to-robot data transfer, spanning infrastructure, data, and model development.</li>
-              </ul>
-            </div>
-          </article>
-
-          <article class="timeline-item">
-            <div class="timeline-meta">
-              <span>2026.06 - 2026.08</span>
-              <strong>The Chinese University of Hong Kong</strong>
-            </div>
-            <div class="timeline-content">
-              <h3>Summer Research Intern, advised by Prof. Zhongyu Li</h3>
-              <p class="tags">Stationary VLA systems · Ego-to-robot pipeline</p>
-              <ul>
-                <li>Explored new stationary VLA system designs and the broader ego-to-robot transfer pipeline.</li>
-                <li>Developed early-stage ideas and experiments toward a robotics manuscript in preparation.</li>
-              </ul>
-            </div>
-          </article>
-
-          <article class="timeline-item">
-            <div class="timeline-meta">
-              <span>2024 - 2025</span>
-              <strong>Tsinghua University, Speech and Audio Laboratory</strong>
-            </div>
-            <div class="timeline-content">
-              <h3>Research Intern</h3>
-              <p class="tags">Speech modeling · Multilingual ASR</p>
-              <ul>
-                <li>Proposed Unified Gradient Projection, a language-balanced gradient projection method for low-resource multilingual ASR.</li>
-                <li>Worked on large-scale model fine-tuning, streaming inference, and multilingual evaluation.</li>
-              </ul>
-            </div>
-          </article>
-        </div>
-      </section>
-
-      <section class="section" id="publications" aria-labelledby="publications-title">
-        <div class="section-heading">
-          <p class="eyebrow">Publications</p>
-          <h2 id="publications-title">Selected Publications</h2>
-        </div>
-        <div class="publication-list">
-          <article class="publication">
-            <div class="pub-marker">IS</div>
-            <div>
-              <h3>Unified Gradient Projection: Language-Balanced Continual Learning for Multilingual Low-Resource ASR</h3>
-              <p><strong>First author.</strong> Interspeech oral presentation.</p>
-              <div class="pub-links">
-                <a href="https://arxiv.org/pdf/2607.11163" target="_blank" rel="noreferrer">arXiv</a>
-              </div>
-            </div>
-          </article>
-          <article class="publication">
-            <div class="pub-marker">ECCV</div>
-            <div>
-              <h3>RoboGesture: Real-Time Semantic-aligned Co-Speech Gestures Generation for Humanoid Interaction</h3>
-              <p><strong>Co-first author.</strong> Real-time gesture generation for expressive humanoid interaction.</p>
-              <div class="pub-links">
-                <a href="https://robogesture.github.io/" target="_blank" rel="noreferrer">Project Page</a>
-                <span class="muted-link" aria-label="arXiv coming soon">arXiv coming soon</span>
-              </div>
-            </div>
-          </article>
-        </div>
-      </section>
-
-      <section class="section" id="projects" aria-labelledby="projects-title">
-        <div class="section-heading">
-          <p class="eyebrow">Projects</p>
-          <h2 id="projects-title">Selected Projects</h2>
-        </div>
-        <div class="project-grid">
-          <article class="project">
-            <p class="project-role">Technical Support / Deployment Engineer · 2026</p>
-            <h3>CES - Galaxy General Robotics</h3>
-            <p>
-              Participated in on-site deployment and debugging of Galbot, a retail service robot, with work across
-              system integration, runtime debugging, and deployment stability in real-world environments.
-            </p>
-          </article>
-          <article class="project">
-            <p class="project-role">Edge AI Deployment</p>
-            <h3>Assistive AI System for Visually Impaired Users</h3>
-            <p>
-              Deployed and optimized Qwen, RAG, and WeNet models on TPU platforms, including model translation,
-              quantization, hardware-aware optimization, and end-to-end system integration.
-            </p>
-            <p class="muted-note">GitHub link to be added.</p>
-          </article>
-        </div>
-      </section>
-
-      <section class="section compact" id="awards" aria-labelledby="awards-title">
-        <div class="section-heading">
-          <p class="eyebrow">Awards</p>
-          <h2 id="awards-title">Honors and Awards</h2>
-        </div>
-        <div class="awards">
-          <p>National Award, China Undergraduate Mathematical Modeling Contest</p>
-          <p>National Award, Integrated Circuit Innovation and Entrepreneurship Competition</p>
-        </div>
-      </section>
-    </main>
-
-    <footer class="site-footer">
-      <p>© <span data-year></span> Ziang Ren</p>
-      <a href="#top">Back to top</a>
-    </footer>
-
-    <script src="script.js"></script>
+      <footer>
+        <p>Last updated September 2026.</p>
+        <p>© 2026 Ziang Ren</p>
+      </footer>
+    </div>
   </body>
 </html>
