@@ -6,13 +6,13 @@
     <title>Ziang Ren</title>
     <meta
       name="description"
-      content="Ziang Ren is an undergraduate researcher working on Vision-Language-Action models, dexterous manipulation, and embodied AI."
+      content="Ziang Ren is an undergraduate researcher working on robot foundation models, world action models, in-context learning, and embodied AI."
     >
     <meta name="author" content="Ziang Ren">
     <meta property="og:title" content="Ziang Ren">
     <meta
       property="og:description"
-      content="Research in Vision-Language-Action models, dexterous manipulation, active vision, and multimodal robot learning."
+      content="Research in robot foundation models, world action models, in-context learning, dexterous manipulation, and multimodal robot learning."
     >
     <meta property="og:type" content="website">
     <meta property="og:image" content="assets/portrait.jpg">
@@ -43,12 +43,7 @@
             </p>
             <p>
               Research Intern at Galbot<br>
-              Vision-Language-Action Models · Dexterous Manipulation
-            </p>
-            <p class="profile-links">
-              <a href="assets/Ziang_Ren_CV.pdf">CV</a>
-              <span aria-hidden="true">/</span>
-              <a href="https://github.com/renziang666" target="_blank" rel="noreferrer">GitHub</a>
+              Robot Foundation Models · VLA · Dexterous Manipulation
             </p>
           </div>
         </header>
@@ -62,10 +57,11 @@
             large-scale data processing, distributed training, model iteration, and real-robot deployment.
           </p>
           <p>
-            My broader interests include human-to-robot data transfer, egocentric pretraining, active vision,
-            and multimodal humanoid interaction. I enjoy building complete learning systems from data collection
-            and model training to inference on physical robots. I am seeking Ph.D. opportunities in embodied AI,
-            robot learning, and multimodal foundation models.
+            My broader interests include World Action Models (WAMs), human-to-robot data transfer, egocentric
+            pretraining, active vision, and multimodal humanoid interaction. I am particularly interested in
+            foundation models that connect deliberative, System-2-style reasoning with responsive, System-1-style
+            robot control. I enjoy building complete learning systems from data collection and model training to
+            inference on physical robots, and I am seeking Ph.D. opportunities in embodied AI and robot learning.
           </p>
         </section>
 
@@ -73,8 +69,12 @@
           <h2>Research Interests</h2>
           <ul class="plain-list">
             <li>
-              <strong>Robot learning:</strong> VLA models, embodied foundation models, dexterous manipulation,
-              in-context adaptation, human-to-robot transfer, and active vision.
+              <strong>Robot foundation models:</strong> VLA models, World Action Models, dexterous manipulation,
+              large-scale pretraining, human-to-robot transfer, and active vision.
+            </li>
+            <li>
+              <strong>In-context robot learning:</strong> learning from heterogeneous demonstrations and bridging
+              low-frequency System-2 reasoning and planning with high-frequency System-1 action execution.
             </li>
             <li>
               <strong>Multimodal learning:</strong> humanoid interaction, co-speech gesture generation,
@@ -86,6 +86,7 @@
         <section id="news">
           <h2>News</h2>
           <ul class="news-list">
+            <li><span>[2026-11]</span> Submitted <strong>Any2Act</strong>, our work on scalable in-context robot learning, to CVPR 2027. Paper coming soon.</li>
             <li><span>[2026-09]</span> Released <a href="https://arxiv.org/abs/2609.25750" target="_blank" rel="noreferrer">Fisheye-VLA</a>, a single-fisheye visual interface for VLA manipulation.</li>
             <li><span>[2026]</span> <a href="https://robogesture.github.io/" target="_blank" rel="noreferrer">RoboGesture</a> was accepted to ECCV 2026.</li>
             <li><span>[2026]</span> Unified Gradient Projection was selected for an oral presentation at Interspeech 2026.</li>
@@ -95,6 +96,30 @@
         <section id="publications">
           <h2>Publications &amp; Preprints</h2>
           <ol class="publication-list">
+            <li>
+              <p class="paper-title">Any2Act: Scaling In-Context Robot Learning from Heterogeneous Demonstrations</p>
+              <p>
+                <a href="https://openreview.net/profile?id=~Ziang_Ren2" target="_blank" rel="noreferrer"><strong>Ziang Ren*</strong></a>,
+                <a href="https://openreview.net/profile?id=~Zifan_Wang3" target="_blank" rel="noreferrer">Zifan Wang*</a>,
+                <a href="https://openreview.net/profile?id=~Zhuoyang_Li10" target="_blank" rel="noreferrer">Zhuoyang Li*</a>,
+                <a href="https://openreview.net/profile?id=~Benhao_Qin1" target="_blank" rel="noreferrer">Benhao Qin</a>,
+                <a href="https://openreview.net/profile?id=~Haoyang_Li26" target="_blank" rel="noreferrer">Haoyang Li</a>,
+                <a href="https://openreview.net/profile?id=~Qingtao_Liu2" target="_blank" rel="noreferrer">Qingtao Liu</a>,
+                <a href="https://openreview.net/profile?id=~Xuchuan_Chen1" target="_blank" rel="noreferrer">Xuchuan Chen</a>,
+                <a href="https://openreview.net/profile?id=~Zekun_Qi2" target="_blank" rel="noreferrer">Zekun Qi</a>,
+                <a href="https://openreview.net/profile?id=~He_Wang5" target="_blank" rel="noreferrer">He Wang</a>,
+                <a href="https://openreview.net/profile?id=~Yanchao_Yang1" target="_blank" rel="noreferrer">Yanchao Yang</a>,
+                <a href="https://openreview.net/profile?id=~Li_Yi2" target="_blank" rel="noreferrer">Li Yi</a>
+              </p>
+              <p class="venue">Submitted to CVPR 2027. Paper coming soon.</p>
+              <p>
+                A foundation model for robot in-context learning that follows heterogeneous demonstrations from
+                teleoperation, simulation, UMI, human video, and other robots. Any2Act uses a unified
+                embodiment-grounded representation and a World Action Model to support real-world, long-horizon
+                mobile manipulation without task-specific fine-tuning.
+              </p>
+            </li>
+
             <li>
               <p class="paper-title">
                 <a href="https://arxiv.org/abs/2609.25750" target="_blank" rel="noreferrer">Fisheye-VLA: Decoupling Coverage and Acuity for Manipulation with a Single Fisheye Camera</a>
@@ -134,7 +159,7 @@
               <p class="paper-links"><a href="https://arxiv.org/abs/2607.11163" target="_blank" rel="noreferrer">Paper</a></p>
             </li>
           </ol>
-          <p class="note">* Equal contribution.</p>
+          <p class="note">* Equal contribution (co-first authors).</p>
         </section>
 
         <section id="experience">
@@ -188,7 +213,7 @@
       </main>
 
       <footer>
-        <p>Last updated September 2026.</p>
+        <p>Last updated November 2026.</p>
         <p>© 2026 Ziang Ren</p>
       </footer>
     </div>

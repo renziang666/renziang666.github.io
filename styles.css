@@ -101,12 +101,6 @@ a:focus-visible {
   font-size: 1.06rem;
 }
 
-.profile-links {
-  display: flex;
-  gap: 9px;
-  margin-top: 16px !important;
-}
-
 section {
   margin: 0 0 34px;
 }
